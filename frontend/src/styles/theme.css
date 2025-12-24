@@ -1,0 +1,80 @@
+body {
+  background: #fdf6ec;
+  color: #3b2f2f;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  background: #7b2c2c;
+}
+
+.navbar a {
+  color: #fff !important;
+}
+
+.btn-theme {
+  background: #c89b3c;
+  color: #000;
+  border: none;
+}
+
+.btn-theme:hover {
+  background: #b38728;
+}
+
+.section-title {
+  color: #7b2c2c;
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+
+
+/* Admin Sidebar Toggle */
+#wrapper {
+  overflow-x: hidden;
+}
+
+#sidebar-wrapper {
+  min-height: 100vh;
+  margin-left: -15rem;
+  transition: margin 0.25s ease-out;
+}
+
+#sidebar-wrapper .sidebar-heading {
+  padding: 0.875rem 1.25rem;
+  font-size: 1.2rem;
+}
+
+#sidebar-wrapper .list-group {
+  width: 15rem;
+}
+
+#page-content-wrapper {
+  min-width: 100vw;
+}
+
+#wrapper.toggled #sidebar-wrapper {
+  margin-left: 0;
+}
+
+@media (min-width: 768px) {
+  #sidebar-wrapper {
+    margin-left: 0;
+  }
+
+  #page-content-wrapper {
+    min-width: 0;
+    width: 100%;
+  }
+
+  #wrapper.toggled #sidebar-wrapper {
+    margin-left: -15rem;
+  }
+}

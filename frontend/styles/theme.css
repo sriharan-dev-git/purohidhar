@@ -1,0 +1,34 @@
+body {
+  background: #fdf6ec;
+  color: #3b2f2f;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  background: #7b2c2c;
+}
+
+.navbar a {
+  color: #fff !important;
+}
+
+.btn-theme {
+  background: #c89b3c;
+  color: #000;
+  border: none;
+}
+
+.btn-theme:hover {
+  background: #b38728;
+}
+
+.section-title {
+  color: #7b2c2c;
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
